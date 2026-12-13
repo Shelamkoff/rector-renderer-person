@@ -30,10 +30,10 @@ const SOCIAL_ICONS = Object.assign(Object.create(null), {
 /**
  * Person/author card block renderer — supports multi-person with carousel
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} locale
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').PersonBlock>}
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} locale
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').PersonBlock>}
  */
-export function createPersonRenderer(classPrefix, /** @type {Record<string, import('../../../shared/localeTypes').LocaleValue>} */ locale) {
+export function createPersonRenderer(classPrefix, /** @type {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} */ locale) {
     const t = (/** @type {string} */ key, /** @type {string} */ fallback) => localeText(locale, key, fallback)
     const p = `${classPrefix}-person`
     /** @type {WeakMap<HTMLElement, PersonResources>} */
@@ -45,9 +45,9 @@ export function createPersonRenderer(classPrefix, /** @type {Record<string, impo
         styles: [styles, carouselStyles],
 
         /**
-         * @param {import('../../../shared/blockDataTypes.js').PersonBlock} block
-         * @param {import('../../runtimeTypes.js').InlineParser} parseInline
-         * @param {import('../../runtimeTypes.js').RendererContext} context
+         * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').PersonBlock} block
+         * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
+         * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').RendererContext} context
          * @returns {HTMLElement}
          */
         render(block, parseInline, context = { ownerDocument: globalThis.document }) {
@@ -220,7 +220,7 @@ export function createPersonRenderer(classPrefix, /** @type {Record<string, impo
 
 /**
  * @param {any} person
- * @param {import('../../runtimeTypes.js').InlineParser} parseInline
+ * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
  * @param {string} p
  * @param {(key: string, fallback: string) => string} t
  * @returns {HTMLElement}
@@ -268,7 +268,7 @@ function renderCard(person, parseInline, p, t, ownerDocument) {
         info.appendChild(bioEl)
     }
 
-    const validLinks = (links || []).filter(/** @type {(l: import('../../../shared/blockDataTypes.js').PersonLink) => boolean} */ (l => !!l.url))
+    const validLinks = (links || []).filter(/** @type {(l: import('@shelamkoff/rector-model/shared/blockDataTypes.js').PersonLink) => boolean} */ (l => !!l.url))
     if (validLinks.length > 0) {
         const linksEl = ownerDocument.createElement('div')
         linksEl.className = `${p}__links`
