@@ -1,6 +1,6 @@
 {
   "name": "@shelamkoff/rector-renderer-person",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "type": "module",
   "license": "MIT",
   "files": [
@@ -32,8 +32,8 @@
     "./styles.css": "./src/styles/renderers/person.css"
   },
   "dependencies": {
-    "@shelamkoff/carousel": "^2.0.0",
-    "@shelamkoff/rector-model": "2.0.1"
+    "@shelamkoff/carousel": "^2.0.3",
+    "@shelamkoff/rector-model": "2.0.2"
   },
   "devDependencies": {
     "jsdom": "27.4.0"
