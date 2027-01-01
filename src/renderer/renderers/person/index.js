@@ -1,10 +1,10 @@
 import { setTrustedHtml } from '@shelamkoff/rector-model/shared/sanitize/sanitizeHtml.js'
 // @ts-check
-import { mediaLabel } from '../../../shared/mediaLabel.js'
+import { mediaLabel } from '@shelamkoff/rector-model/shared/mediaLabel.js'
 import { personDataSchema } from '@shelamkoff/rector-model/shared/blockSchemas/person.js'
 import { Carousel, createSwipe, carouselStylesUrl } from '@shelamkoff/carousel'
 import { setSafeUrlAttribute } from '@shelamkoff/rector-model/shared/sanitize/sanitizeUrl.js'
-import { localeText } from '../locale.js'
+import { localeText } from '@shelamkoff/rector-model/shared/rendererLocale.js'
 import { createDerivedRendererClassName, registerBundledRendererStyle } from '@shelamkoff/rector-model/renderer/bundledStyles.js'
 
 const styles = registerBundledRendererStyle(new URL('./styles.css?no-inline', import.meta.url).href)

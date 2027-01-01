@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@shelamkoff/carousel": "^2.0.3",
-    "@shelamkoff/rector-model": "2.0.2"
+    "@shelamkoff/rector-model": "2.1.0"
   },
   "devDependencies": {
     "jsdom": "27.4.0"
